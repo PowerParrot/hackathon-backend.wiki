@@ -10,3 +10,4 @@
 ## Chrome API
 
 * Demo: https://www.google.com/intl/en/chrome/demos/speech.html
+* Docs: https://developers.google.com/web/updates/2013/01/Voice-Driven-Web-Apps-Introduction-to-the-Web-Speech-API?hl=en
