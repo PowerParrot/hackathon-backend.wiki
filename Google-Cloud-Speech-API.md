@@ -5,3 +5,8 @@
 
 
 * PyAudio: https://people.csail.mit.edu/hubert/pyaudio/docs/
+
+
+## Chrome API
+
+* Demo: https://www.google.com/intl/en/chrome/demos/speech.html
