@@ -3,3 +3,5 @@
 * Examples @GH: https://github.com/GoogleCloudPlatform/python-docs-samples/tree/master/speech
 * API docs: https://cloud.google.com/speech/reference/rpc/
 
+
+* PyAudio: https://people.csail.mit.edu/hubert/pyaudio/docs/
