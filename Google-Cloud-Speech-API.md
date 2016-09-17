@@ -1,4 +1,5 @@
 * Web including live demo: https://cloud.google.com/speech/
 * Examples: https://cloud.google.com/speech/docs/samples
 * Examples @GH: https://github.com/GoogleCloudPlatform/python-docs-samples/tree/master/speech
+* API docs: https://cloud.google.com/speech/reference/rpc/
 
